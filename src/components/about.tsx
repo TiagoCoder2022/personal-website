@@ -1,6 +1,6 @@
 import Image from "next/image";
 import React from "react";
-import B1 from "../../public/assets/img/b1.svg";
+import B3 from "../../public/assets/img/b3.png";
 import Badge from "./ui/badge";
 import SectionHeader from "./section-header";
 
@@ -44,10 +44,8 @@ const About = () => {
       <div className="grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-6">
         <div className="border border-white/15 rounded-xl overflow-hidden hover:-translate-y-1 transition-all">
           <Image
-            src={B1}
+            src={B3}
             alt="Notebook"
-            width={400}
-            height={400}
             className="object-cover w-full h-full"
           />
         </div>
