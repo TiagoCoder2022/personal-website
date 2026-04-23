@@ -1,44 +1,62 @@
 import Image from "next/image";
-import TailwindCSSLogo from "../../public/assets/svgs/Tailwind-Logo.svg";
-import ReactLogo from "../../public/assets/svgs/react-logo.svg";
-import TypescriptLogo from "../../public/assets/svgs/TS-Logo.svg";
-import FigmaLogo from "../../public/assets/svgs/figma-logo.svg";
-import VercelLogo from "../../public/assets/svgs/Vercel-Logo.svg";
-import OpenAILogo from "../../public/assets/svgs/openai-logo.svg";
-import Docker from "../../public/assets/svgs/docker.svg";
+import TailwindIcon from "../../public/assets/svgs/Tailwind-Logo.svg";
+import ReactIcon from "../../public/assets/svgs/react-logo.svg";
+import TypescriptIcon from "../../public/assets/svgs/TS-Logo.svg";
+import FigmaIcon from "../../public/assets/svgs/figma-logo.svg";
+import VercelIcon from "../../public/assets/svgs/Vercel-Logo.svg";
+import OpenAIIcon from "../../public/assets/svgs/openai-logo.svg";
+import DockerIcon from "../../public/assets/svgs/docker.svg";
+import JavaIcon from "../../public/assets/svgs/java-icon.svg";
+import NodeIcon from "../../public/assets/svgs/nodejs-icon.svg";
+import PostgresIcon from "../../public/assets/svgs/PostgresSQL.svg";
 
 export const logos = [
+  { src: ReactIcon, alt: "React Logo", name: "React", width: 30, height: 30 },
   {
-    src: OpenAILogo,
-    alt: "OpenAI Logo",
-    name: "OpenAI",
-    width: 30,
-    height: 30,
-  },
-  { src: ReactLogo, alt: "React Logo", name: "React", width: 30, height: 30 },
-  {
-    src: VercelLogo,
+    src: VercelIcon,
     alt: "Vercel Logo",
     name: "Next.js",
     width: 30,
     height: 30,
   },
   {
-    src: TypescriptLogo,
+    src: TypescriptIcon,
     alt: "TypeScript Logo",
     name: "TypeScript",
     width: 30,
     height: 30,
   },
   {
-    src: TailwindCSSLogo,
+    src: TailwindIcon,
     alt: "Tailwind CSS Logo",
     name: "Tailwind CSS",
     width: 30,
     height: 30,
   },
-  { src: FigmaLogo, alt: "Figma Logo", name: "Figma", width: 23, height: 23 },
-  { src: Docker, alt: "Docker Logo", name: "Docker", width: 30, height: 30 },
+  { src: FigmaIcon, alt: "Figma Logo", name: "Figma", width: 23, height: 23 },
+  {
+    src: DockerIcon,
+    alt: "Docker Logo",
+    name: "Docker",
+    width: 30,
+    height: 30,
+  },
+  {
+    src: OpenAIIcon,
+    alt: "OpenAI Logo",
+    name: "OpenAI",
+    width: 30,
+    height: 30,
+  },
+  { src: JavaIcon, alt: "Java Logo", name: "Java", width: 40, height: 40 },
+  { src: NodeIcon, alt: "Node Logo", name: "Node.js", width: 30, height: 30 },
+  {
+    src: PostgresIcon,
+    alt: "Postgres Logo",
+    name: "PostgresSQL",
+    width: 40,
+    height: 40,
+  },
 ];
 
 interface LogoProps {
@@ -93,7 +111,7 @@ export const LogoList = ({ startIndex = 0 }: { startIndex?: number }) => (
         >
           <Logo {...logo} />
         </div>
-      ))
+      )),
     ).flat()}
   </div>
 );
