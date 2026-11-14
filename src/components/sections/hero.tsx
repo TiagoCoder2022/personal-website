@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Spotlight } from "./ui/spotlight";
+import { Spotlight } from "../ui/spotlight";
 import Technologies from "@/components/technoligies";
 import Link from "next/link";
 import { clashDisplay } from "@/lib/fonts";
