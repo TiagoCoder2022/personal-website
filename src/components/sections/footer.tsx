@@ -1,15 +1,15 @@
-import { socialMedia } from "@/app/data";
+import { socialMediaFooter } from "@/app/data";
 
 const Footer = () => {
   return (
     <footer className="mx-auto max-w-screen-xl px-5 py-4 md:py-10">
       <div className="flex flex-col md:flex-row justify-between items-center mt-16">
         <p className="md:text-base text-sm text-text-secondary font-light">
-          © 2025 Tiago Alves. All rights reserved.
+          © 2026 Tiago Alves. All rights reserved.
         </p>
 
         <div className="hidden md:flex items-center gap-6 mt-6 md:mt-0">
-          {socialMedia.map((social) => (
+          {socialMediaFooter.map((social) => (
             <a
               key={social.id}
               href={social.link}
