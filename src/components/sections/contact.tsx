@@ -1,8 +1,8 @@
 import { Navigation } from "lucide-react";
-import MagicButton from "./ui/magic-button";
+import MagicButton from "../ui/magic-button";
 import { socialMedia } from "@/app/data";
 import Link from "next/link";
-import BlurText from "./ui/blur-text";
+import BlurText from "../ui/blur-text";
 import { clashDisplay } from "@/lib/fonts";
 
 const Contact = () => {
