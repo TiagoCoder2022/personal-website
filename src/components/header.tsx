@@ -54,8 +54,8 @@ export default function Header() {
             </button>
           ))}
         </div>
-        <NavbarButton href="/resume/Full-Stack-cv.pdf" download>
-          My Resume
+        <NavbarButton href="https://github.com/TiagoCoder2022" download target="_blank">
+          My Github
         </NavbarButton>
       </NavBody>
 
@@ -81,11 +81,12 @@ export default function Header() {
             </button>
           ))}
           <NavbarButton
-            href="/resume/Full-Stack-cv.pdf"
+            href="https://github.com/TiagoCoder2022"
             download
             className="mt-4 w-full"
+            target="_blank"
           >
-            My Resume
+            My Github
           </NavbarButton>
         </MobileNavMenu>
       </MobileNav>
