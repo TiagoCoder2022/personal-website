@@ -49,7 +49,7 @@ const ContactPage = () => {
             <div className=" flex items-center justify-center border-2 border-bg-600 rounded-full overflow-hidden w-28 h-28 my-5">
               <div className="rounded-full overflow-hidden w-24 h-24">
                 <Image
-                  src="/profile-pic.jpeg"
+                  src="/assets/img/profile-pic.png"
                   alt="contact"
                   width={200}
                   height={200}
