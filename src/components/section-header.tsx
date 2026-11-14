@@ -31,7 +31,7 @@ const SectionHeader: React.FC<SectionHeaderProps> = ({
         delay={150}
         animateBy="words"
         direction="top"
-        className={` text-3xl md:text-5xl max-w-2xl font-bold text-center ${clashDisplay.className} antialiased`}
+        className={`text-3xl md:text-5xl max-w-2xl font-bold text-center ${clashDisplay.className} antialiased`}
       >
         {before}
         {highlightedWord && (
