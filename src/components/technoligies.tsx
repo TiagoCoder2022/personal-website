@@ -4,7 +4,7 @@ import ReactIcon from "../../public/assets/svgs/react-logo.svg";
 import TypescriptIcon from "../../public/assets/svgs/TS-Logo.svg";
 import FigmaIcon from "../../public/assets/svgs/figma-logo.svg";
 import VercelIcon from "../../public/assets/svgs/Vercel-Logo.svg";
-import OpenAIIcon from "../../public/assets/svgs/openai-logo.svg";
+import ClaudeIcon from "../../public/assets/svgs/claude-color.svg";
 import DockerIcon from "../../public/assets/svgs/docker.svg";
 import JavaIcon from "../../public/assets/svgs/java-icon.svg";
 import NodeIcon from "../../public/assets/svgs/nodejs-icon.svg";
@@ -42,9 +42,9 @@ export const logos = [
     height: 30,
   },
   {
-    src: OpenAIIcon,
-    alt: "OpenAI Logo",
-    name: "OpenAI",
+    src: ClaudeIcon,
+    alt: "Claude Logo",
+    name: "Claude Code",
     width: 30,
     height: 30,
   },
