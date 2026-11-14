@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Header from "@/components/header";
-import Footer from "@/components/footer";
+import Footer from "@/components/sections/footer";
 import { satoshi } from "@/lib/fonts";
 import { Toaster } from "@/components/ui/sonner";
 
