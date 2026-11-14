@@ -2,7 +2,7 @@
 import ProjectsSection from "@/components/projects-section";
 import Contact from "@/components/sections/contact";
 import { Experience } from "@/components/sections/experience";
-import { AboutTest } from "@/components/sections/about-test";
+import { About } from "@/components/sections/about";
 import { HeroTest } from "@/components/sections/hero-test";
 import Technologies from "@/components/technoligies";
 
@@ -12,10 +12,10 @@ export default function Home() {
       {/*<Hero />*/}
       <HeroTest />
       <Technologies />
-      <AboutTest />
+      <About />
       <Experience />
       <ProjectsSection />
-      <Contact />      
+      <Contact />
     </>
   );
 }

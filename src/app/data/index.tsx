@@ -1,4 +1,17 @@
-import { Github, Instagram, Linkedin, Twitter, Mail } from "lucide-react";
+import {
+  Github,
+  Instagram,
+  Linkedin,
+  Twitter,
+  Mail,
+  Code2,
+  Rocket,
+  User,
+  Lightbulb,
+  Briefcase,
+  Layers,
+  Award,
+} from "lucide-react";
 
 export const projects = [
   {
@@ -364,6 +377,24 @@ export const socialMedia = [
     link: "https://github.com/TiagoCoder2022",
   },
   {
+    id: 3,
+    icon: <Linkedin />,
+    link: "https://www.linkedin.com/in/tiago-dev/",
+  },
+  {
+    id: 4,
+    icon: <Twitter />,
+    link: "https://x.com/TiagoCoder2022",
+  },
+];
+
+export const socialMediaFooter = [
+  {
+    id: 1,
+    icon: <Github />,
+    link: "https://github.com/TiagoCoder2022",
+  },
+  {
     id: 2,
     icon: <Instagram />,
     link: "https://www.instagram.com/_tiagoalves/",
@@ -382,5 +413,66 @@ export const socialMedia = [
     id: 5,
     icon: <Mail />,
     link: "mailto:tiagodev.alves@gmail.com",
+  },
+];
+
+export const careerEvents = [
+  {
+    year: "2025 – Present",
+    title: "Backend Developer",
+    subtitle: "JallCard",
+    description:
+      "Developing and maintaining backend routines for credit and debit card data processing using Java and Scala. Working with automated testing (JUnit and Mockito), code reviews, and agile methodologies.",
+    icon: <Briefcase className="h-4 w-4 mr-2 text-primary" />,
+  },
+  {
+    year: "2024 – 2025",
+    title: "Full-Stack Developer",
+    subtitle: "Almode",
+    description:
+      "Developed and maintained a web application serving over 10,000 users. Built responsive interfaces with React, Vue.js, and TypeScript, and RESTful APIs with Java, Spring Boot, and PostgreSQL.",
+    icon: <Briefcase className="h-4 w-4 mr-2 text-primary" />,
+  },
+  {
+    year: "2023",
+    title: "Full-Stack Development",
+    subtitle: "Full Stack Club",
+    description:
+      "Completed a hands-on development program focused on modern web technologies, application architecture, API development, and database management.",
+    icon: <Layers className="h-4 w-4 mr-2 text-primary" />,
+  },
+  {
+    year: "2012 – 2013",
+    title: "Information Technology Management",
+    subtitle: "UNIP – Universidade Paulista",
+    description:
+      "Earned a degree in Information Technology Management, developing foundational knowledge in software development, information systems, databases, IT infrastructure, and technology management. Built a foundation for understanding how technology supports business processes and organizational goals.",
+    icon: <Award className="h-4 w-4 mr-2 text-primary" />,
+  },
+];
+
+export const highlights = [
+  {
+    icon: Code2,
+    title: "Clean Code",
+    description:
+      "Writing maintainable, scalable code that stands the test of time.",
+  },
+  {
+    icon: Rocket,
+    title: "Performance",
+    description:
+      "Optimizing for speed and delivering lightning-fast user experiences.",
+  },
+  {
+    icon: User,
+    title: "Collaboration",
+    description: "Working closely with teams to bring ideas to life.",
+  },
+  {
+    icon: Lightbulb,
+    title: "Innovation",
+    description:
+      "Staying ahead with the latest technologies and best practices.",
   },
 ];
