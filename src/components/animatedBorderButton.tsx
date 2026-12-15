@@ -1,27 +1,27 @@
-import { ReactNode } from "react";
+import { ButtonHTMLAttributes, ReactNode } from "react";
 
-interface AnimatedBorderButtonProps {
+interface AnimatedBorderButtonProps
+  extends ButtonHTMLAttributes<HTMLButtonElement> {
   children: ReactNode;
-  href?: string;
-  download?: string | boolean;
 }
 
 export const AnimatedBorderButton = ({
   children,
-  href = "/resume/Full-Stack-cv.pdf",
-  download = true,
+  className = "",
+  type = "button",
+  ...props
 }: AnimatedBorderButtonProps) => {
   return (
-    <a
-      href={href}
-      download={download}
-     className="relative inline-flex items-center justify-center bg-transparent border border-border
+    <button
+      type={type}
+      className={`relative inline-flex items-center justify-center bg-transparent border border-border
       text-foreground hover:border-primary/50 transition-all
       duration-1000 focus:outline-none focus-visible:ring-2
       focus-visible:ring-primary focus-visible:ring-offset-2
       group px-4 py-3 md:px-8 md:py-4 font-medium
       text-sm md:text-base rounded-full overflow-visible
-      animated-border cursor-pointer whitespace-nowrap"
+      animated-border cursor-pointer whitespace-nowrap ${className}`}
+      {...props}
     >
       {/* Animated SVG Border */}
       <svg
@@ -29,6 +29,7 @@ export const AnimatedBorderButton = ({
         viewBox="0 0 200 60"
         preserveAspectRatio="none"
         style={{ overflow: "visible" }}
+        aria-hidden="true"
       >
         <path
           d="M 30,1 A 29,29 0 0 0 1,30 L 1,30 A 29,29 0 0 0 30,59 L 170,59 A 29,29 0 0 0 199,30 L 199,30 A 29,29 0 0 0 170,1 Z"
@@ -45,6 +46,6 @@ export const AnimatedBorderButton = ({
       <span className="relative z-10 flex items-center justify-center gap-2">
         {children}
       </span>
-    </a>
+    </button>
   );
 };

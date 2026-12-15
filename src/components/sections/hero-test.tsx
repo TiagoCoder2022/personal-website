@@ -1,4 +1,5 @@
 "use client";
+
 import { ArrowRight, Download } from "lucide-react";
 import Link from "next/link";
 import { Button } from "../ui/button";
@@ -7,7 +8,8 @@ import { socialMedia } from "@/app/data";
 import Image from "next/image";
 import ProfilePic from "../../../public/assets/img/profile.jpeg";
 import { clashDisplay } from "@/lib/fonts";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
+import { CvDownloadDialog } from "../cv-download-dialog";
 
 function seededRandom(seed: number) {
   const x = Math.sin(seed) * 10000;
@@ -25,6 +27,7 @@ function generateDots(count: number) {
 }
 
 export const HeroTest = () => {
+  const [cvDialogOpen, setCvDialogOpen] = useState(false);
   const dots = useMemo(() => generateDots(30), []);
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden">
@@ -58,7 +61,9 @@ export const HeroTest = () => {
             </div>
 
             <div className="space-y-4 ">
-              <h1 className={`${clashDisplay.className} text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-300`}>
+              <h1
+                className={`${clashDisplay.className} text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-300`}
+              >
                 Cafting{" "}
                 <span className="text-purple-500 glow-text">scalable</span>
                 <br />
@@ -69,15 +74,15 @@ export const HeroTest = () => {
                 </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-800">
-              Hi, I&apos;m Tiago Alves — a Fullstack Developer with a strong focus on backend development using Java and Spring Boot. I build scalable systems, robust APIs, and modern web applications.
+                Hi, I&apos;m Tiago Alves — a Fullstack Developer with a strong
+                focus on backend development using Java and Spring Boot. I build
+                scalable systems, robust APIs, and modern web applications.
               </p>
             </div>
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-
               {/* Action Buttons */}
               <div className="flex items-center gap-3">
-
                 <Link href="/#contact">
                   <Button className="h-11 px-4 md:px-8 md:py-7 text-sm md:text-base font-medium bg-purple-500 rounded-full text-white shadow-[0_4px_14px_0_rgb(0,118,255,39%)] hover:shadow-[0_6px_20px_rgba(0,118,255,23%)] hover:bg-purple-400 transition-all duration-300 hover:-translate-y-0.5 ease-linear whitespace-nowrap">
                     Contact me
@@ -85,11 +90,10 @@ export const HeroTest = () => {
                   </Button>
                 </Link>
 
-                <AnimatedBorderButton>
+                <AnimatedBorderButton onClick={() => setCvDialogOpen(true)}>
                   <Download className="w-4 h-4 md:w-5 md:h-5" />
                   Download CV
                 </AnimatedBorderButton>
-
               </div>
 
               {/* Social Links */}
@@ -110,7 +114,6 @@ export const HeroTest = () => {
                   </a>
                 ))}
               </div>
-
             </div>
           </div>
           {/* Right Column */}
@@ -153,6 +156,8 @@ export const HeroTest = () => {
           </div>
         </div>
       </div>
+
+      <CvDownloadDialog open={cvDialogOpen} onOpenChange={setCvDialogOpen} />
     </section>
   );
 };
